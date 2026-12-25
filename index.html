@@ -325,7 +325,7 @@ function badgeHtml(f) {
 }
 
 function starSideCardHTML(playerName, isCountry, side) {
-  if (!playerName) return { line: '', affil: '' };
+  if (!playerName) return { line: `<div class="star-line star-side-${side}"></div>`, affil: '' };   // keep the grid cell: with one star on a side, the other side's star slid into it
   const stat = PLAYER_STATS[playerName];
   // no photo (or a dead one) still fills the avatar column: the row is a 3-column grid, and an empty slot
   // shifted the name into it and under the shirt-number badge (Vincenzo Grifo, 2026-10-24)
@@ -589,8 +589,8 @@ function build() {
         <div>9/21–9/24 國際賽週期五大聯賽暫無賽事；9/25起為歐國聯比賽週（見上方分頁）。</div>
         <div>10/1–10/9 國際賽週期五大聯賽暫無賽事，歐國聯聯賽階段第3–4輪（見上方分頁）。</div>
         <div>11/10–11/20 國際賽週期五大聯賽暫無賽事，歐國聯聯賽階段第5–6輪（見上方分頁）；西甲11/28–11/30開球時間公布後，「時間未定」分頁的場次會自動排入。</div>
-        <div>12月：時間旁標「約」的場次，兩個來源的開球時間不一致，待轉播表公布後確認；西甲12/19–12/21開球時間公布後，「時間未定」分頁的場次會自動排入。巴黎聖日耳曼的洲際盃決賽（12/17）與法國盃64強（12/21）對手未定，確定後補上。</div>
-        <div>資料整理：2026-11-29</div>
+        <div>1月：西甲1/17、1/24、1/31與義甲1/30–1/31共8場開球時間未公布，列在「時間未定」分頁，公布後會自動排入。足總盃、國王盃、法國盃與義大利盃是否轉播，以轉播單位公告為準。</div>
+        <div>資料整理：2026-12-26</div>
       </footer>
     </main>
   `;
