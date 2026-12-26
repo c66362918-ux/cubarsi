@@ -103,7 +103,7 @@ window.FAMILY_BANK=[
     ],
     "correct": "Go ahead and ask",
     "explain": "Fire away 是請對方儘管問。",
-    "phrase": "No worries",
+    "phrase": "Fire away",
     "text": "Sorry to hold everyone up. I've got one more question.|No worries. Fire away.",
     "zh": "不好意思耽誤大家，我還有一個問題。|沒問題，儘管問。",
     "audio": "audio/4060f36a806fe5ce4dcc.mp3"
@@ -1146,7 +1146,7 @@ window.FAMILY_BANK=[
       "Throw the bag away"
     ],
     "correct": "Leave it in storage",
-    "explain": "cloak a bag = 寄放包包。",
+    "explain": "cloak a bag = 寄放包包。本題為虛構英語情境；依 AO 2027 入場規定第 19(b) 條，澳網不接受大型包包或行李箱寄放，每人限帶一個可放在座位下方的包包。實際入場以澳網官網規定為準。",
     "phrase": "Cloak it",
     "text": "That bag's a bit bulky for the arena. You can cloak it over at the bag storage counter if you'd like.",
     "zh": "那個包包對球場而言有點大。你可以到寄物櫃台寄放。",
