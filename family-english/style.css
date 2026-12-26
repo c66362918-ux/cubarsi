@@ -49,3 +49,6 @@ details{margin-top:13px;border-top:1px solid var(--border);padding-top:10px}summ
 footer{color:var(--muted);font-size:.82rem;padding-top:15px!important;padding-bottom:30px!important;border-top:1px solid var(--border)}
 #toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--sky);color:#061a2d;max-width:calc(100% - 32px);padding:12px 18px;border-radius:12px;display:none;font-weight:700;z-index:50}#toast.show{display:block}
 @media(max-width:520px){.wrap{padding-left:13px;padding-right:13px}.card,.hero{padding:15px}.header-inner b{font-size:1.1rem}.back{font-size:.78rem}.stats{gap:5px}.stat{padding:8px}.stat b{font-size:1.15rem}.grid{grid-template-columns:1fr}.option{font-size:1.04rem}}
+
+/* Preserve line breaks in option-by-option review. */
+.explain p{white-space:pre-line;overflow-wrap:anywhere}
