@@ -70,7 +70,7 @@ window.FAMILY_BANK=[
     "phrase": "How are ya going?",
     "text": "G'day! How are ya going? First time in Melbourne?",
     "zh": "你好！最近如何？第一次來墨爾本嗎？",
-    "audio": "audio/a47b0f6b71d1df4b35ac.mp3"
+    "audio": "audio/a47b0f6b71d1df4b35ac-pron-v10.mp3"
   },
   {
     "id": "F01-5",
@@ -88,7 +88,7 @@ window.FAMILY_BANK=[
     "phrase": "Good on ya",
     "text": "I've ticked yes on the declaration because I wasn't sure.|Good on ya. Let's have a look at what you've brought.",
     "zh": "我不確定所以在申報單勾了「是」。|做得好。讓我們看看你帶了什麼。",
-    "audio": "audio/98bf00a7def9178a1cdf.mp3"
+    "audio": "audio/98bf00a7def9178a1cdf-pron-v10.mp3"
   },
   {
     "id": "F01-6",
@@ -394,7 +394,7 @@ window.FAMILY_BANK=[
     "phrase": "Chuck a U-ey",
     "text": "We missed the turning. I'll chuck a U-ey at the next legal spot and drop you on the other side.",
     "zh": "我們錯過轉彎處了。我會在下一個合法地點迴轉，讓你在另一側下車。",
-    "audio": "audio/18c5dff787ee5b319965.mp3"
+    "audio": "audio/18c5dff787ee5b319965-pron-v10.mp3"
   },
   {
     "id": "F04-5",
@@ -430,7 +430,7 @@ window.FAMILY_BANK=[
     "phrase": "Touch on",
     "text": "You've got your AO ticket for the special 70a today, so just show it to the driver. The metro is different; you'll need to touch on normally.",
     "zh": "你今天有澳網票，可以搭特別的 70a，出示給司機就好。地鐵不同，仍須正常刷卡。",
-    "audio": "audio/e8b0a77bc632690fce43.mp3"
+    "audio": "audio/e8b0a77bc632690fce43-pron-v10.mp3"
   },
   {
     "id": "F05-1",
@@ -1942,7 +1942,7 @@ window.FAMILY_BANK=[
     "phrase": "Catch ya later",
     "text": "Cheers for the local tips. Catch ya later!",
     "zh": "感謝你提供在地建議，下次見！",
-    "audio": "audio/50603020ab88fff258f0.mp3"
+    "audio": "audio/50603020ab88fff258f0-pron-v10.mp3"
   }
 ];
 window.FAMILY_UNITS=[
